@@ -27,6 +27,8 @@ The project includes a SHA-256 pixel-level audit that found 47 cross-split dupli
 
 In R, I analyzed 609 Empatica E4 recording sessions from 15 nurses. The work covered timestamp reconciliation, sensor-stream checks, deterministic event matching, and paired non-parametric tests for physiological stress data.
 
+- [Source code](https://github.com/sujalguptaofficial/wearable-nurse-stress-analysis)
+
 ## Experience
 
 My research and policy work includes roles with GIDEON Informatics, NITI Aayog, the Food Safety and Standards Authority of India, IIHMR, the Central Ground Water Board, and the Department of Biotechnology, Government of India.
