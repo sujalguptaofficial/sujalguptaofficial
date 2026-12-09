@@ -1,16 +1,45 @@
-## Hi there 👋
+# Sujal Gupta
 
-<!--
-**sujalguptaofficial/sujalguptaofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work with clinical and biomedical data, medical AI, and evidence-based health policy. My background in life sciences and my work in Python, R, and SQL shape how I approach a problem: start with the source data, make the assumptions explicit, and keep the analysis reproducible.
 
-Here are some ideas to get you started:
+I am based in New Delhi, India. I completed a B.Sc. in Life Sciences at the University of Delhi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Clinical and biomedical data analysis
+- Medical imaging and machine learning
+- Biostatistics, data quality audits, and leakage checks
+- Wearable sensor telemetry
+- Digital health and health policy research
+
+## Selected work
+
+### Diabetic retinopathy grading
+
+[DR_Research_Framework](https://github.com/sujalguptaofficial/DR_Research_Framework) is a reproducible framework for five-class diabetic retinopathy grading on the APTOS 2019 fundus-image dataset. It uses ResNet50 and DenseNet121 feature extraction, 3,072-dimensional feature fusion, LightGBM, and fold-restricted SMOTEENN.
+
+The project includes a SHA-256 pixel-level audit that found 47 cross-split duplicate pairs and 31 label conflicts. On a locked, deduplicated test set of 339 images, the reported results were 83.48% accuracy, 0.8701 quadratic weighted kappa, and 0.8363 weighted F1.
+
+- [Source code](https://github.com/sujalguptaofficial/DR_Research_Framework)
+- [Archived release and DOI](https://doi.org/10.5281/zenodo.22056828)
+
+### Wearable biomarker telemetry
+
+In R, I analyzed 609 Empatica E4 recording sessions from 15 nurses. The work covered timestamp reconciliation, sensor-stream checks, deterministic event matching, and paired non-parametric tests for physiological stress data.
+
+## Experience
+
+My research and policy work includes roles with GIDEON Informatics, NITI Aayog, the Food Safety and Standards Authority of India, IIHMR, the Central Ground Water Board, and the Department of Biotechnology, Government of India.
+
+## Tools
+
+`Python` · `R` · `SQL` · `pandas` · `scikit-learn` · `TensorFlow` · `LightGBM` · `Tableau` · `Power BI` · `Git`
+
+## Find me
+
+- Portfolio: [sujalgupta.vercel.app](https://sujalgupta.vercel.app/)
+- LinkedIn: [linkedin.com/in/sujalguptaofficial](https://www.linkedin.com/in/sujalguptaofficial/)
+- ORCID: [0009-0000-6128-7488](https://orcid.org/0009-0000-6128-7488)
+- Email: [sujalguptaofficial@gmail.com](mailto:sujalguptaofficial@gmail.com)
+
+I am open to work and research collaborations in clinical data analytics, bioinformatics, medical AI, and health strategy.
