@@ -1,5 +1,3 @@
-# Sujal Gupta
-
 I work with clinical and biomedical data, medical AI, and evidence-based health policy. My background in life sciences and my work in Python, R, and SQL shape how I approach a problem: start with the source data, make the assumptions explicit, and keep the analysis reproducible.
 
 I am based in New Delhi, India. I completed a B.Sc. in Life Sciences at the University of Delhi.
