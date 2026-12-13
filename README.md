@@ -1,18 +1,25 @@
 # Sujal Gupta
 
-I work with clinical and biomedical data, medical AI, and evidence-based health policy. My background in life sciences and my work in Python, R, and SQL shape how I approach a problem: start with the source data, make the assumptions explicit, and keep the analysis reproducible.
+I work across machine learning for the life sciences, computational chemistry, medical imaging, and clinical data analysis. My background in life sciences and my work in Python, R, and SQL shape how I approach a problem: start with the source data, make the assumptions explicit, and keep the analysis reproducible.
 
 I am based in New Delhi, India. I completed a B.Sc. in Life Sciences at the University of Delhi.
 
 ## What I work on
 
-- Clinical and biomedical data analysis
+- Cheminformatics, solvation thermodynamics, and molecular simulation
 - Medical imaging and machine learning
+- Clinical and biomedical data analysis
 - Biostatistics, data quality audits, and leakage checks
-- Wearable sensor telemetry
-- Digital health and health policy research
+- Wearable sensor telemetry and digital health research
 
 ## Selected work
+
+### Computational cryobiology and cryoprotectant formulation
+
+[virtual-cryoprotectant-workspace](https://github.com/sujalguptaofficial/virtual-cryoprotectant-workspace) is a local-first four-stage workbench for aqueous cryoprotectant discovery and vitrification formulation design. It combines RDKit structure curation and reactive-group quarantine, sub-zero COSMO-SAC and openCOSMO-RS solvation thermodynamics (with optional local ORCA 6 quantum surfaces), 4-site TIP4P/Ice GROMACS energy minimization and 253.15 K multi-solute simulations with mixture rheology and Gordon-Taylor Tg estimates, and a 96-well LightGBM formulation ranking pipeline paired with Kleinhans two-parameter cell osmotic transport bounds and Hopkins 2012 critical warming rate checks.
+
+- [Source code](https://github.com/sujalguptaofficial/virtual-cryoprotectant-workspace)
+- [Release v1.9.0](https://github.com/sujalguptaofficial/virtual-cryoprotectant-workspace/releases/tag/v1.9.0)
 
 ### Diabetic retinopathy grading
 
@@ -35,7 +42,7 @@ My research and policy work includes roles with GIDEON Informatics, NITI Aayog, 
 
 ## Tools
 
-`Python` · `R` · `SQL` · `pandas` · `scikit-learn` · `TensorFlow` · `LightGBM` · `Tableau` · `Power BI` · `Git`
+`Python` · `R` · `SQL` · `RDKit` · `LightGBM` · `scikit-learn` · `TensorFlow` · `SciPy` · `pandas` · `GROMACS` · `FastAPI` · `Tableau` · `Power BI` · `Git`
 
 ## Find me
 
@@ -44,4 +51,4 @@ My research and policy work includes roles with GIDEON Informatics, NITI Aayog, 
 - ORCID: [0009-0000-6128-7488](https://orcid.org/0009-0000-6128-7488)
 - Email: [sujalguptaofficial@gmail.com](mailto:sujalguptaofficial@gmail.com)
 
-I am open to work and research collaborations in clinical data analytics, bioinformatics, medical AI, and health strategy.
+I am open to work and research collaborations in machine learning for the life sciences, computational biology, medical AI, and clinical data analytics.
